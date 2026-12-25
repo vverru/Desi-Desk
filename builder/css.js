@@ -2259,5 +2259,47 @@ details[open] .faq-question::after {
   .content-block p{max-width:1100px}
 }
 
+/* Bold India mobile compact fixes (2026-12-25) */
+@media (max-width:768px){
+  .container{padding-left:.85rem;padding-right:.85rem}
+  .header-inner{height:52px;gap:.35rem}
+  .site-header .logo{gap:.4rem;min-width:0}
+  .site-header .logo-icon{width:30px;height:30px;border-radius:8px;flex:none}
+  .site-header .logo-icon svg{width:17px;height:17px}
+  .site-header .logo-title{font-size:1.05rem}
+  .header-actions{gap:.35rem;flex:none}
+  .site-header .header-search-btn{width:34px;height:34px;padding:0;justify-content:center;border-radius:50%}
+  .header-search-text{display:none}
+  .site-header .theme-toggle-btn{width:34px;height:34px;flex:none}
+  .site-header .header-cta-btn{padding:.42rem .6rem;font-size:.8rem}
+  .site-header .menu-toggle{padding:.3rem;flex:none}
+  .main-content{padding-top:.45rem}
+  .hero{padding:.35rem .85rem 0}
+  .hero-title{font-size:1.42rem;line-height:1.15;margin-bottom:.15rem}
+  .bold-india-tagline{font-size:.95rem;margin:.05rem 0 .5rem}
+  .hero-subtitle{display:none}
+  .hero-trust-row{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:.35rem;margin-bottom:.6rem;padding-bottom:2px;scrollbar-width:none}
+  .hero-trust-row::-webkit-scrollbar,.search-suggestions::-webkit-scrollbar,.filter-pills::-webkit-scrollbar{display:none}
+  .hero-trust-pill{flex:none;font-size:.68rem;padding:.2rem .55rem;white-space:nowrap}
+  .search-container{margin-bottom:.15rem}
+  .search-input{padding:.68rem 2.4rem .68rem 2.7rem;font-size:.95rem}
+  .search-suggestions{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:.35rem;margin-top:.5rem;padding-bottom:2px;scrollbar-width:none}
+  .search-suggestions>span{flex:none;font-size:.75rem}
+  .suggestion-pill{flex:none;font-size:.72rem;padding:.3rem .6rem;white-space:nowrap}
+  .filter-pills{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:.35rem;margin:.55rem 0 .35rem;padding-bottom:2px;scrollbar-width:none}
+  .filter-pill{flex:none;font-size:.74rem;padding:.38rem .65rem;white-space:nowrap}
+  .section-header{margin-bottom:.55rem;flex-wrap:nowrap;align-items:center}
+  .section-title{font-size:1.05rem;white-space:nowrap}
+  #popularSection,#exploreSection{margin-bottom:1.1rem!important}
+  .grid-tools{gap:.55rem;margin-bottom:1.1rem}
+  .tool-card{padding:.65rem;border-radius:12px}
+  .tool-card-header{margin-bottom:.35rem}
+  .tool-card-icon{width:30px;height:30px;border-radius:8px}
+  .tool-card-icon svg{width:16px;height:16px}
+  .tool-card-title{font-size:.85rem;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:.2rem}
+  .tool-card-desc{font-size:.72rem;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:.3rem}
+  .tool-card-footer{font-size:.72rem}
+}
+
 `;
 };

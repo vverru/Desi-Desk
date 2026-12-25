@@ -96,7 +96,7 @@ ${getHeaderHtml('', 'home')}
     <div class="search-container">
       <div class="search-input-box">
         <svg class="search-input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <input type="text" id="homeSearchInput" class="search-input" placeholder="Search 109+ free tools (e.g. compress pdf, merge, emi, qr, json)..." autocomplete="off" />
+        <input type="text" id="homeSearchInput" class="search-input" placeholder="Search 109 tools..." autocomplete="off" />
         <button id="homeClearSearch" class="search-clear-btn" aria-label="Clear search">&times;</button>
       </div>
       <div class="search-suggestions">
