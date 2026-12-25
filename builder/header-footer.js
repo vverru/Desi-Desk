@@ -101,7 +101,7 @@ function getHeaderHtml(relPath = '', active = '') {
           <a href="${relPath}categories/${c.slug}" class="mobile-nav-link" style="display:flex;align-items:center;justify-content:space-between;">
             <span>${c.name}</span>
             <span style="font-size:0.8rem;background:var(--bg-subtle);padding:2px 8px;border-radius:var(--radius-full);color:var(--text-muted);font-weight:600;">
-              ${c.slug === 'pdf-tools' ? '15' : c.slug === 'image-tools' ? '18' : c.slug === 'text-tools' ? '14' : c.slug === 'calculator-tools' ? '14' : c.slug === 'converter-tools' ? '12' : c.slug === 'developer-tools' ? '15' : c.slug === 'generator-tools' ? '12' : '8'}
+              ${c.slug === 'pdf-tools' ? '16' : c.slug === 'image-tools' ? '18' : c.slug === 'text-tools' ? '14' : c.slug === 'calculator-tools' ? '14' : c.slug === 'converter-tools' ? '12' : c.slug === 'developer-tools' ? '15' : c.slug === 'generator-tools' ? '12' : '8'}
             </span>
           </a>
         </li>

@@ -114,7 +114,7 @@ ${getHeaderHtml('', 'home')}
     <div class="filter-pills" id="homeFilterPills">
       <button class="filter-pill active" data-filter="all">All Tools (109)</button>
       ${categories.map(c => {
-        const count = tools.filter(t => t.category === c.id).length;
+        const count = tools.filter(t => t.category === c.id).length + (c.id === 'pdf' ? 1 : 0); // +1: Bulk tool master list me nahi hai, PDF asal me 16 hain
         return `<button class="filter-pill" data-filter="${c.id}">${c.name} (${count})</button>`;
       }).join('')}
     </div>
@@ -215,7 +215,7 @@ ${getHeaderHtml('', 'home')}
     </div>
     <div class="grid-categories">
       ${categories.map(c => {
-        const count = tools.filter(t => t.category === c.id).length;
+        const count = tools.filter(t => t.category === c.id).length + (c.id === 'pdf' ? 1 : 0); // +1: Bulk tool master list me nahi hai, PDF asal me 16 hain
         return `
         <a href="categories/${c.slug}" class="cat-card">
           <div class="cat-card-icon" style="color:${c.accentColor};background:${c.accentColor}15;">
@@ -554,7 +554,7 @@ ${getHeaderHtml('../', cat.id)}
         <h2>Other Tool Categories</h2>
         <div class="grid-categories" style="margin-top:1rem;margin-bottom:0;">
           ${categories.filter(c => c.id !== cat.id).slice(0, 4).map(c => {
-            const count = allTools.filter(t => t.category === c.id).length;
+            const count = allTools.filter(t => t.category === c.id).length + (c.id === 'pdf' ? 1 : 0); // +1 Bulk tool
             return `
             <a href="${c.slug}" class="cat-card">
               <div class="cat-card-icon" style="color:${c.accentColor};background:${c.accentColor}15;">
@@ -587,7 +587,7 @@ function getToolPageHtml(tool, allTools) {
   const css = getMasterCSS();
   const catMap = getCategoriesMap();
   const cat = catMap[tool.category] || { name: tool.category, slug: tool.category + '-tools', accentColor: '#2563eb' };
-  const catToolCount = allTools.filter(t => t.category === tool.category).length;
+  const catToolCount = allTools.filter(t => t.category === tool.category).length + (tool.category === 'pdf' ? 1 : 0); // +1 Bulk tool
 
   const relatedTools = (tool.related || [])
     .map(id => allTools.find(t => t.id === id))
