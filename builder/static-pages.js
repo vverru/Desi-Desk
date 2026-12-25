@@ -33,8 +33,8 @@ function getIndexHtml(tools) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DesiDesk - 108+ Free Online Tools For Your Daily Work</title>
-  <meta name="description" content="108+ free online tools for PDF, image, text, calculations, converters, developer utilities, and generators. 100% private, browser-based, zero file uploads.">
+  <title>DesiDesk - 109+ Free Online Tools For Your Daily Work</title>
+  <meta name="description" content="109+ free online tools for PDF, image, text, calculations, converters, developer utilities, and generators. 100% private, browser-based, zero file uploads.">
   <meta name="keywords" content="online tools, pdf tools, compress pdf, merge pdf, image compressor, emi calculator, gst calculator, json formatter, qr code generator, free web tools">
   <link rel="canonical" href="https://www.desidesk.in/">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -44,15 +44,15 @@ function getIndexHtml(tools) {
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.desidesk.in/">
-  <meta property="og:title" content="DesiDesk - 108+ Free Online Tools For Your Daily Work">
+  <meta property="og:title" content="DesiDesk - 109+ Free Online Tools For Your Daily Work">
   <meta property="og:description" content="Fast, 100% private browser-based online tools. No file uploads, no registration required.">
   <meta property="og:image" content="https://www.desidesk.in/favicon.svg">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://www.desidesk.in/">
-  <meta name="twitter:title" content="DesiDesk - 108+ Free Online Tools">
-  <meta name="twitter:description" content="All-in-one suite of 108+ fast, free and 100% private online tools.">
+  <meta name="twitter:title" content="DesiDesk - 109+ Free Online Tools">
+  <meta name="twitter:description" content="All-in-one suite of 109+ fast, free and 100% private online tools.">
 
   <style>
 ${css}
@@ -70,7 +70,7 @@ ${getHeaderHtml('', 'home')}
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
       <span>100% Client-Side Privacy &bull; Zero Server Uploads</span>
     </div>
-    <h1 class="hero-title">108+ Free Online Tools <span class="hero-gradient">For Your Daily Work</span></h1>
+    <h1 class="hero-title">109+ Free Online Tools <span class="hero-gradient">For Your Daily Work</span></h1>
     <p class="hero-subtitle">
       Fast, free, and secure online utilities. Compress &amp; merge PDFs, resize photos, calculate EMI &amp; GST, generate QR codes, test code, and convert files &mdash; running entirely inside your browser.
     </p>
@@ -95,7 +95,7 @@ ${getHeaderHtml('', 'home')}
     <div class="search-container">
       <div class="search-input-box">
         <svg class="search-input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <input type="text" id="homeSearchInput" class="search-input" placeholder="Search 108+ free tools (e.g. compress pdf, merge, emi, qr, json)..." autocomplete="off" />
+        <input type="text" id="homeSearchInput" class="search-input" placeholder="Search 109+ free tools (e.g. compress pdf, merge, emi, qr, json)..." autocomplete="off" />
         <button id="homeClearSearch" class="search-clear-btn" aria-label="Clear search">&times;</button>
       </div>
       <div class="search-suggestions">
@@ -111,7 +111,7 @@ ${getHeaderHtml('', 'home')}
 
     <!-- Category Filter Pills -->
     <div class="filter-pills" id="homeFilterPills">
-      <button class="filter-pill active" data-filter="all">All Tools (108)</button>
+      <button class="filter-pill active" data-filter="all">All Tools (109)</button>
       ${categories.map(c => {
         const count = tools.filter(t => t.category === c.id).length;
         return `<button class="filter-pill" data-filter="${c.id}">${c.name} (${count})</button>`;
@@ -125,7 +125,7 @@ ${getHeaderHtml('', 'home')}
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
         </div>
         <div>
-          <div style="font-size:0.875rem;font-weight:700;color:var(--secondary);">PDF Tools (15)</div>
+          <div style="font-size:0.875rem;font-weight:700;color:var(--secondary);">PDF Tools (16)</div>
           <div style="font-size:0.75rem;color:#10b981;font-weight:600;">Compress, Merge &amp; Split</div>
         </div>
       </div>
@@ -181,7 +181,7 @@ ${getHeaderHtml('', 'home')}
         <p class="section-desc">Most popular productivity tools used every day</p>
       </div>
       <a href="#allToolsSection" class="btn btn-outline btn-sm">
-        View All 108 Tools &darr;
+        View All 109 Tools &darr;
       </a>
     </div>
     <div class="grid-tools">
@@ -236,7 +236,7 @@ ${getHeaderHtml('', 'home')}
     <div id="allToolsSection"></div>
     <div class="section-header">
       <div>
-        <h2 class="section-title" id="directoryTitle">All Online Tools (108)</h2>
+        <h2 class="section-title" id="directoryTitle">All Online Tools (109)</h2>
         <p class="section-desc">Instant access to every client-side tool on DesiDesk</p>
       </div>
     </div>
@@ -321,7 +321,7 @@ ${getHeaderHtml('', 'home')}
         <details class="faq-item">
           <summary class="faq-question">Is DesiDesk free to use?</summary>
           <div class="faq-answer">
-            Yes, all 108 published tools on DesiDesk are 100% free with no hidden charges, trial periods, or premium paywalls.
+            Yes, all 109 published tools on DesiDesk are 100% free with no hidden charges, trial periods, or premium paywalls.
           </div>
         </details>
       </div>
@@ -381,7 +381,7 @@ ${getCommonScript(toolsJson, '')}
     } else {
       noResultsAlert.style.display = 'none';
       if (currentFilter === 'all') {
-        directoryTitle.textContent = q ? 'Search Results (' + visibleCount + ' tools)' : 'All Online Tools (108)';
+        directoryTitle.textContent = q ? 'Search Results (' + visibleCount + ' tools)' : 'All Online Tools (109)';
       } else {
         const catName = filterPills.length ? Array.from(filterPills).find(p => p.getAttribute('data-filter') === currentFilter)?.textContent.split(' (')[0] : '';
         directoryTitle.textContent = (catName || 'Filtered') + ' (' + visibleCount + ' tools)';
@@ -960,7 +960,7 @@ function getStaticPageHtml(pageType, tools) {
         <li><strong>Maximum Speed:</strong> Without waiting for multi-megabyte file uploads, operations complete instantly using your local device CPU and GPU.</li>
         <li><strong>No Account Required:</strong> No login barriers, subscriptions, or credit card requirements.</li>
         <li><strong>Mobile First:</strong> Clean, responsive UI tailored for Android, iOS, tablets, and desktop computers.</li>
-        <li><strong>Comprehensive Coverage:</strong> Over 108 dedicated tools across PDF, image, text, financial calculation, unit conversion, and developer needs.</li>
+        <li><strong>Comprehensive Coverage:</strong> Over 109 dedicated tools across PDF, image, text, financial calculation, unit conversion, and developer needs.</li>
       </ul>
 
       <div id="guides" style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid var(--border-light);">
@@ -1106,7 +1106,7 @@ function getStaticPageHtml(pageType, tools) {
     `;
   } else if (pageType === '404') {
     title = 'Page Not Found (404) - DesiDesk.in';
-    desc = 'Page not found on DesiDesk.in. Search over 108+ free online productivity tools.';
+    desc = 'Page not found on DesiDesk.in. Search over 109+ free online productivity tools.';
     contentHtml = `
       <div style="text-align:center;padding:3rem 1rem;">
         <div style="font-size:4rem;font-weight:900;color:var(--primary);line-height:1;">404</div>

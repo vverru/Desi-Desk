@@ -5,7 +5,7 @@ function getHeaderHtml(relPath = '', active = '') {
   return `
 <header class="site-header">
   <div class="container header-inner">
-    <a href="${relPath}index.html" class="logo" title="DesiDesk - 108+ Free Online Tools">
+    <a href="${relPath}index.html" class="logo" title="DesiDesk - 109+ Free Online Tools">
       <div class="logo-icon">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
       </div>
@@ -46,7 +46,7 @@ function getHeaderHtml(relPath = '', active = '') {
     </nav>
 
     <div class="header-actions">
-      <button class="header-search-btn" id="openSearchBtn" aria-label="Search tools" title="Search 108+ tools (⌘K)">
+      <button class="header-search-btn" id="openSearchBtn" aria-label="Search tools" title="Search 109+ tools (⌘K)">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
         <span class="header-search-text">Search</span>
         <span class="search-shortcut-badge">⌘K</span>
@@ -88,13 +88,13 @@ function getHeaderHtml(relPath = '', active = '') {
     <div style="padding: 1rem 1.25rem 0.5rem;">
       <button class="btn btn-primary btn-block btn-sm" onclick="document.getElementById('mobileMenu').classList.remove('open');document.getElementById('openSearchBtn').click();" style="display:flex;align-items:center;justify-content:center;gap:0.5rem;">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        Search 108+ Online Tools
+        Search 109+ Online Tools
       </button>
     </div>
 
     <ul class="mobile-nav-list">
       <li><a href="${relPath}index.html" class="mobile-nav-link">Home</a></li>
-      <li><a href="${relPath}index.html#allToolsSection" class="mobile-nav-link" style="font-weight:700;color:var(--primary);">Explore All 108 Tools</a></li>
+      <li><a href="${relPath}index.html#allToolsSection" class="mobile-nav-link" style="font-weight:700;color:var(--primary);">Explore All 109 Tools</a></li>
       <li style="margin-top:0.5rem;padding:0.4rem 0.5rem;font-size:0.75rem;font-weight:700;text-transform:uppercase;color:var(--text-muted);letter-spacing:0.05em;">Categories</li>
       ${categories.map(c => `
         <li>
@@ -148,7 +148,7 @@ function getFooterHtml(relPath = '') {
       <div>
         <h4 class="footer-heading">Top Categories</h4>
         <ul class="footer-links">
-          <li><a href="${relPath}categories/pdf-tools.html">PDF Tools (15)</a></li>
+          <li><a href="${relPath}categories/pdf-tools.html">PDF Tools (16)</a></li>
           <li><a href="${relPath}categories/image-tools.html">Image Tools (18)</a></li>
           <li><a href="${relPath}categories/text-tools.html">Text Utilities (14)</a></li>
           <li><a href="${relPath}categories/calculator-tools.html">Financial &amp; Calculators (14)</a></li>
@@ -194,7 +194,7 @@ function getFooterHtml(relPath = '') {
         <a href="${relPath}privacy-policy.html">Privacy</a>
         <a href="${relPath}terms.html">Terms</a>
         <a href="${relPath}contact.html">Support</a>
-        <a href="${relPath}index.html#allToolsSection">All 108 Tools</a>
+        <a href="${relPath}index.html#allToolsSection">All 109 Tools</a>
       </div>
     </div>
   </div>
@@ -208,13 +208,13 @@ function getSearchModalHtml(relPath = '') {
   <div class="search-modal-box">
     <div class="search-modal-header">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-      <input type="text" class="search-modal-input" id="searchModalInput" placeholder="Search 108+ free online tools (e.g. compress, merge, emi, qr, json)..." autocomplete="off" />
+      <input type="text" class="search-modal-input" id="searchModalInput" placeholder="Search 109+ free online tools (e.g. compress, merge, emi, qr, json)..." autocomplete="off" />
       <button id="closeSearchBtn" aria-label="Close search" style="background:none;border:none;cursor:pointer;color:var(--text-muted);padding:4px;">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
     </div>
     <div class="search-modal-results" id="searchModalResults">
-      <div style="padding:1.5rem;text-align:center;color:var(--text-muted);font-size:0.9rem;">Type to instantly search all 108 tools...</div>
+      <div style="padding:1.5rem;text-align:center;color:var(--text-muted);font-size:0.9rem;">Type to instantly search all 109 tools...</div>
     </div>
   </div>
 </div>
