@@ -71,6 +71,7 @@ ${getHeaderHtml('', 'home')}
       <span>100% Client-Side Privacy &bull; Zero Server Uploads</span>
     </div>
     <h1 class="hero-title">109+ Free Online Tools <span class="hero-gradient">For Your Daily Work</span></h1>
+    <p class="bold-india-tagline">Photo 20KB karo, GST nikalo &mdash; sab free</p>
     <p class="hero-subtitle">
       Fast, free, and secure online utilities. Compress &amp; merge PDFs, resize photos, calculate EMI &amp; GST, generate QR codes, test code, and convert files &mdash; running entirely inside your browser.
     </p>
@@ -223,7 +224,7 @@ ${getHeaderHtml('', 'home')}
           <div>
             <h3 class="cat-card-title">${c.name}</h3>
             <p class="cat-card-desc">${c.tagline}</p>
-            <div class="cat-tool-count">${count} Tools Available &rarr;</div>
+            <div class="cat-tool-count">${count} </div>
           </div>
         </a>
         `;
