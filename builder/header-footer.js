@@ -5,7 +5,7 @@ function getHeaderHtml(relPath = '', active = '') {
   return `
 <header class="site-header">
   <div class="container header-inner">
-    <a href="${relPath}index.html" class="logo" title="DesiDesk - 109+ Free Online Tools">
+    <a href="${relPath || './'}" class="logo" title="DesiDesk - 109+ Free Online Tools">
       <div class="logo-icon">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
       </div>
@@ -17,17 +17,17 @@ function getHeaderHtml(relPath = '', active = '') {
 
     <nav class="nav-desktop">
       <ul class="nav-links">
-        <li><a href="${relPath}index.html" class="nav-link ${active === 'home' ? 'active' : ''}">Home</a></li>
-        <li><a href="${relPath}index.html#allToolsSection" class="nav-link ${active === 'all' ? 'active' : ''}">All Tools</a></li>
+        <li><a href="${relPath || './'}" class="nav-link ${active === 'home' ? 'active' : ''}">Home</a></li>
+        <li><a href="${relPath || './'}#allToolsSection" class="nav-link ${active === 'all' ? 'active' : ''}">All Tools</a></li>
         <li class="nav-item-dropdown">
-          <a href="${relPath}index.html#exploreSection" class="nav-link nav-dropdown-toggle">
+          <a href="${relPath || './'}#exploreSection" class="nav-link nav-dropdown-toggle">
             Categories
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left:3px;"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <div class="nav-dropdown-menu">
             <div class="nav-dropdown-grid">
               ${categories.map(c => `
-                <a href="${relPath}categories/${c.slug}.html" class="nav-dropdown-item">
+                <a href="${relPath}categories/${c.slug}" class="nav-dropdown-item">
                   <div class="nav-dropdown-icon" style="color:${c.accentColor};background:${c.accentColor}18;">
                     ${c.icon}
                   </div>
@@ -40,8 +40,8 @@ function getHeaderHtml(relPath = '', active = '') {
             </div>
           </div>
         </li>
-        <li><a href="${relPath}about.html#guides" class="nav-link ${active === 'blog' ? 'active' : ''}">Blog</a></li>
-        <li><a href="${relPath}about.html" class="nav-link ${active === 'about' ? 'active' : ''}">About</a></li>
+        <li><a href="${relPath}about#guides" class="nav-link ${active === 'blog' ? 'active' : ''}">Blog</a></li>
+        <li><a href="${relPath}about" class="nav-link ${active === 'about' ? 'active' : ''}">About</a></li>
       </ul>
     </nav>
 
@@ -57,7 +57,7 @@ function getHeaderHtml(relPath = '', active = '') {
         <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
       </button>
 
-      <a href="${relPath}index.html#allToolsSection" class="btn btn-primary btn-sm header-cta-btn">
+      <a href="${relPath || './'}#allToolsSection" class="btn btn-primary btn-sm header-cta-btn">
         All Tools
       </a>
 
@@ -71,7 +71,7 @@ function getHeaderHtml(relPath = '', active = '') {
 <div class="mobile-menu" id="mobileMenu">
   <div class="mobile-menu-content">
     <div class="mobile-menu-header">
-      <a href="${relPath}index.html" class="logo">
+      <a href="${relPath || './'}" class="logo">
         <div class="logo-icon">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
         </div>
@@ -93,12 +93,12 @@ function getHeaderHtml(relPath = '', active = '') {
     </div>
 
     <ul class="mobile-nav-list">
-      <li><a href="${relPath}index.html" class="mobile-nav-link">Home</a></li>
-      <li><a href="${relPath}index.html#allToolsSection" class="mobile-nav-link" style="font-weight:700;color:var(--primary);">Explore All 109 Tools</a></li>
+      <li><a href="${relPath || './'}" class="mobile-nav-link">Home</a></li>
+      <li><a href="${relPath || './'}#allToolsSection" class="mobile-nav-link" style="font-weight:700;color:var(--primary);">Explore All 109 Tools</a></li>
       <li style="margin-top:0.5rem;padding:0.4rem 0.5rem;font-size:0.75rem;font-weight:700;text-transform:uppercase;color:var(--text-muted);letter-spacing:0.05em;">Categories</li>
       ${categories.map(c => `
         <li>
-          <a href="${relPath}categories/${c.slug}.html" class="mobile-nav-link" style="display:flex;align-items:center;justify-content:space-between;">
+          <a href="${relPath}categories/${c.slug}" class="mobile-nav-link" style="display:flex;align-items:center;justify-content:space-between;">
             <span>${c.name}</span>
             <span style="font-size:0.8rem;background:var(--bg-subtle);padding:2px 8px;border-radius:var(--radius-full);color:var(--text-muted);font-weight:600;">
               ${c.slug === 'pdf-tools' ? '15' : c.slug === 'image-tools' ? '18' : c.slug === 'text-tools' ? '14' : c.slug === 'calculator-tools' ? '14' : c.slug === 'converter-tools' ? '12' : c.slug === 'developer-tools' ? '15' : c.slug === 'generator-tools' ? '12' : '8'}
@@ -106,11 +106,11 @@ function getHeaderHtml(relPath = '', active = '') {
           </a>
         </li>
       `).join('')}
-      <li style="margin-top:0.75rem;border-top:1px solid var(--border-light);padding-top:0.75rem;"><a href="${relPath}about.html#guides" class="mobile-nav-link">Blog &amp; Guides</a></li>
-      <li><a href="${relPath}about.html" class="mobile-nav-link">About DesiDesk</a></li>
-      <li><a href="${relPath}privacy-policy.html" class="mobile-nav-link">Privacy Policy</a></li>
-      <li><a href="${relPath}terms.html" class="mobile-nav-link">Terms of Service</a></li>
-      <li><a href="${relPath}contact.html" class="mobile-nav-link">Contact Us</a></li>
+      <li style="margin-top:0.75rem;border-top:1px solid var(--border-light);padding-top:0.75rem;"><a href="${relPath}about#guides" class="mobile-nav-link">Blog &amp; Guides</a></li>
+      <li><a href="${relPath}about" class="mobile-nav-link">About DesiDesk</a></li>
+      <li><a href="${relPath}privacy-policy" class="mobile-nav-link">Privacy Policy</a></li>
+      <li><a href="${relPath}terms" class="mobile-nav-link">Terms of Service</a></li>
+      <li><a href="${relPath}contact" class="mobile-nav-link">Contact Us</a></li>
     </ul>
   </div>
 </div>
@@ -123,7 +123,7 @@ function getFooterHtml(relPath = '') {
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="${relPath}index.html" class="footer-logo">
+        <a href="${relPath || './'}" class="footer-logo">
           <div class="logo-icon" style="background:linear-gradient(135deg, #2563eb, #0ea5e9);">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
           </div>
@@ -148,39 +148,39 @@ function getFooterHtml(relPath = '') {
       <div>
         <h4 class="footer-heading">Top Categories</h4>
         <ul class="footer-links">
-          <li><a href="${relPath}categories/pdf-tools.html">PDF Tools (16)</a></li>
-          <li><a href="${relPath}categories/image-tools.html">Image Tools (18)</a></li>
-          <li><a href="${relPath}categories/text-tools.html">Text Utilities (14)</a></li>
-          <li><a href="${relPath}categories/calculator-tools.html">Financial &amp; Calculators (14)</a></li>
-          <li><a href="${relPath}categories/developer-tools.html">Developer Tools (15)</a></li>
-          <li><a href="${relPath}categories/converter-tools.html">Unit Converters (12)</a></li>
-          <li><a href="${relPath}categories/generator-tools.html">Generators (12)</a></li>
-          <li><a href="${relPath}categories/utility-tools.html">File Utilities (8)</a></li>
+          <li><a href="${relPath}categories/pdf-tools">PDF Tools (16)</a></li>
+          <li><a href="${relPath}categories/image-tools">Image Tools (18)</a></li>
+          <li><a href="${relPath}categories/text-tools">Text Utilities (14)</a></li>
+          <li><a href="${relPath}categories/calculator-tools">Financial &amp; Calculators (14)</a></li>
+          <li><a href="${relPath}categories/developer-tools">Developer Tools (15)</a></li>
+          <li><a href="${relPath}categories/converter-tools">Unit Converters (12)</a></li>
+          <li><a href="${relPath}categories/generator-tools">Generators (12)</a></li>
+          <li><a href="${relPath}categories/utility-tools">File Utilities (8)</a></li>
         </ul>
       </div>
 
       <div>
         <h4 class="footer-heading">Popular Tools</h4>
         <ul class="footer-links">
-          <li><a href="${relPath}tools/pdf/compress-pdf.html">Compress PDF Online</a></li>
-          <li><a href="${relPath}tools/pdf/merge-pdf.html">Merge PDF Online</a></li>
-          <li><a href="${relPath}tools/pdf/split-pdf.html">Split PDF Pages</a></li>
-          <li><a href="${relPath}tools/image/image-compressor.html">Image Compressor</a></li>
-          <li><a href="${relPath}tools/generator/qr-code-generator.html">QR Code Generator (UPI &amp; WiFi)</a></li>
-          <li><a href="${relPath}tools/calculator/gst-calculator.html">GST Calculator India</a></li>
-          <li><a href="${relPath}tools/calculator/emi-calculator.html">Loan EMI Calculator</a></li>
-          <li><a href="${relPath}tools/developer/json-formatter.html">JSON Formatter &amp; Validator</a></li>
+          <li><a href="${relPath}tools/pdf/compress-pdf">Compress PDF Online</a></li>
+          <li><a href="${relPath}tools/pdf/merge-pdf">Merge PDF Online</a></li>
+          <li><a href="${relPath}tools/pdf/split-pdf">Split PDF Pages</a></li>
+          <li><a href="${relPath}tools/image/image-compressor">Image Compressor</a></li>
+          <li><a href="${relPath}tools/generator/qr-code-generator">QR Code Generator (UPI &amp; WiFi)</a></li>
+          <li><a href="${relPath}tools/calculator/gst-calculator">GST Calculator India</a></li>
+          <li><a href="${relPath}tools/calculator/emi-calculator">Loan EMI Calculator</a></li>
+          <li><a href="${relPath}tools/developer/json-formatter">JSON Formatter &amp; Validator</a></li>
         </ul>
       </div>
 
       <div>
         <h4 class="footer-heading">About &amp; Legal</h4>
         <ul class="footer-links">
-          <li><a href="${relPath}about.html">About DesiDesk</a></li>
-          <li><a href="${relPath}privacy-policy.html">Privacy Policy</a></li>
-          <li><a href="${relPath}terms.html">Terms of Service</a></li>
-          <li><a href="${relPath}disclaimer.html">Disclaimer</a></li>
-          <li><a href="${relPath}contact.html">Contact Us</a></li>
+          <li><a href="${relPath}about">About DesiDesk</a></li>
+          <li><a href="${relPath}privacy-policy">Privacy Policy</a></li>
+          <li><a href="${relPath}terms">Terms of Service</a></li>
+          <li><a href="${relPath}disclaimer">Disclaimer</a></li>
+          <li><a href="${relPath}contact">Contact Us</a></li>
           <li><a href="${relPath}sitemap.xml">XML Sitemap</a></li>
         </ul>
       </div>
@@ -191,10 +191,10 @@ function getFooterHtml(relPath = '') {
         &copy; 2026 <strong>DesiDesk.in</strong>. Crafted with pride for speed, privacy, and simplicity.
       </div>
       <div class="footer-legal-links">
-        <a href="${relPath}privacy-policy.html">Privacy</a>
-        <a href="${relPath}terms.html">Terms</a>
-        <a href="${relPath}contact.html">Support</a>
-        <a href="${relPath}index.html#allToolsSection">All 109 Tools</a>
+        <a href="${relPath}privacy-policy">Privacy</a>
+        <a href="${relPath}terms">Terms</a>
+        <a href="${relPath}contact">Support</a>
+        <a href="${relPath || './'}#allToolsSection">All 109 Tools</a>
       </div>
     </div>
   </div>

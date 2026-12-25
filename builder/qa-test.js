@@ -64,11 +64,11 @@ htmlFiles.forEach(file => {
 });
 
 // 3. Verify internal links inside index.html
-const toolLinkMatches = indexHtml.match(/href="tools\/[^"]+\.html"/g) || [];
+const toolLinkMatches = indexHtml.match(/href="tools\/[^"#]+"/g) || [];
 console.log(`Found ${toolLinkMatches.length} tool links on index.html.`);
 toolLinkMatches.forEach(m => {
   const target = m.replace('href="', '').replace('"', '');
-  const targetFull = path.join(ROOT_DIR, target);
+  const targetFull = path.join(ROOT_DIR, target.endsWith('.html') ? target : `${target}.html`);
   assert(fs.existsSync(targetFull), `Link on index.html ${target} must exist on disk`);
 });
 
@@ -83,7 +83,7 @@ locMatches.forEach(loc => {
   if (urlPath === '') {
     assert(fs.existsSync(path.join(ROOT_DIR, 'index.html')), 'Root URL must map to index.html');
   } else {
-    assert(fs.existsSync(path.join(ROOT_DIR, urlPath)), `Sitemap URL ${urlPath} must exist on disk`);
+    assert(fs.existsSync(path.join(ROOT_DIR, urlPath.endsWith('.html') ? urlPath : `${urlPath}.html`)), `Sitemap URL ${urlPath} must exist on disk`);
   }
 });
 

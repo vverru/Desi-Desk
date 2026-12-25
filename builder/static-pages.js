@@ -18,7 +18,7 @@ function getIndexHtml(tools) {
     desc: t.shortDesc,
     cat: t.category,
     catName: catMap[t.category] ? catMap[t.category].name : t.category,
-    url: `tools/${t.category}/${t.slug}.html`,
+    url: `tools/${t.category}/${t.slug}`,
     keywords: t.keywords
   })));
 
@@ -186,7 +186,7 @@ ${getHeaderHtml('', 'home')}
     </div>
     <div class="grid-tools">
       ${popularTools.map(t => `
-        <a href="tools/${t.category}/${t.slug}.html" class="tool-card" onclick="saveRecent('${t.id}')">
+        <a href="tools/${t.category}/${t.slug}" class="tool-card" onclick="saveRecent('${t.id}')">
           <div class="tool-card-header">
             <div class="tool-card-icon" style="color:${catMap[t.category] ? catMap[t.category].accentColor : '#2563eb'};background:${catMap[t.category] ? catMap[t.category].accentColor + '15' : '#eff6ff'};">
               ${catMap[t.category] ? catMap[t.category].icon : ''}
@@ -216,7 +216,7 @@ ${getHeaderHtml('', 'home')}
       ${categories.map(c => {
         const count = tools.filter(t => t.category === c.id).length;
         return `
-        <a href="categories/${c.slug}.html" class="cat-card">
+        <a href="categories/${c.slug}" class="cat-card">
           <div class="cat-card-icon" style="color:${c.accentColor};background:${c.accentColor}15;">
             ${c.icon}
           </div>
@@ -242,7 +242,7 @@ ${getHeaderHtml('', 'home')}
     </div>
     <div class="grid-tools" id="directoryGrid">
       ${tools.map(t => `
-        <a href="tools/${t.category}/${t.slug}.html" class="tool-card" data-category="${t.category}" data-name="${t.name.toLowerCase()}" data-desc="${t.shortDesc.toLowerCase()}" data-keywords="${(t.keywords || '').toLowerCase()}" onclick="saveRecent('${t.id}')">
+        <a href="tools/${t.category}/${t.slug}" class="tool-card" data-category="${t.category}" data-name="${t.name.toLowerCase()}" data-desc="${t.shortDesc.toLowerCase()}" data-keywords="${(t.keywords || '').toLowerCase()}" onclick="saveRecent('${t.id}')">
           <div class="tool-card-header">
             <div class="tool-card-icon" style="color:${catMap[t.category] ? catMap[t.category].accentColor : '#2563eb'};background:${catMap[t.category] ? catMap[t.category].accentColor + '15' : '#eff6ff'};">
               ${catMap[t.category] ? catMap[t.category].icon : ''}
@@ -465,7 +465,7 @@ function getCategoryPageHtml(cat, allTools) {
     desc: t.shortDesc,
     cat: t.category,
     catName: catMap[t.category] ? catMap[t.category].name : t.category,
-    url: `tools/${t.category}/${t.slug}.html`,
+    url: `tools/${t.category}/${t.slug}`,
     keywords: t.keywords
   })));
 
@@ -498,7 +498,7 @@ ${getHeaderHtml('../', cat.id)}
 <main class="main-content">
   <div class="container">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="../index.html">Home</a>
+      <a href="../">Home</a>
       <span class="sep">/</span>
       <span class="current">${cat.name}</span>
     </nav>
@@ -524,7 +524,7 @@ ${getHeaderHtml('../', cat.id)}
 
     <div class="grid-tools">
       ${catTools.map(t => `
-        <a href="../tools/${t.category}/${t.slug}.html" class="tool-card" onclick="saveRecent('${t.id}')">
+        <a href="../tools/${t.category}/${t.slug}" class="tool-card" onclick="saveRecent('${t.id}')">
           <div class="tool-card-header">
             <div class="tool-card-icon" style="color:${cat.accentColor};background:${cat.accentColor}15;">
               ${cat.icon}
@@ -555,7 +555,7 @@ ${getHeaderHtml('../', cat.id)}
           ${categories.filter(c => c.id !== cat.id).slice(0, 4).map(c => {
             const count = allTools.filter(t => t.category === c.id).length;
             return `
-            <a href="${c.slug}.html" class="cat-card">
+            <a href="${c.slug}" class="cat-card">
               <div class="cat-card-icon" style="color:${c.accentColor};background:${c.accentColor}15;">
                 ${c.icon}
               </div>
@@ -599,7 +599,7 @@ function getToolPageHtml(tool, allTools) {
     desc: t.shortDesc,
     cat: t.category,
     catName: catMap[t.category] ? catMap[t.category].name : t.category,
-    url: `tools/${t.category}/${t.slug}.html`,
+    url: `tools/${t.category}/${t.slug}`,
     keywords: t.keywords
   })));
 
@@ -712,9 +712,9 @@ ${getHeaderHtml('../../', tool.category)}
 <main class="main-content">
   <div class="container">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="../../index.html">Home</a>
+      <a href="../../">Home</a>
       <span class="sep">/</span>
-      <a href="../../categories/${cat.slug}.html">${cat.name}</a>
+      <a href="../../categories/${cat.slug}">${cat.name}</a>
       <span class="sep">/</span>
       <span class="current">${tool.name}</span>
     </nav>
@@ -847,7 +847,7 @@ ${getHeaderHtml('../../', tool.category)}
               <div style="font-size:0.8rem;color:var(--text-muted);">${catToolCount} Tools in this category</div>
             </div>
           </div>
-          <a href="../../categories/${cat.slug}.html" class="btn btn-outline btn-sm btn-block">
+          <a href="../../categories/${cat.slug}" class="btn btn-outline btn-sm btn-block">
             Explore All ${cat.name} &rarr;
           </a>
         </div>
@@ -861,7 +861,7 @@ ${getHeaderHtml('../../', tool.category)}
           </div>
           <div style="display:flex;flex-direction:column;gap:0.65rem;">
             ${relatedTools.map(r => `
-              <a href="../../tools/${r.category}/${r.slug}.html" style="display:flex;align-items:center;justify-content:space-between;padding:0.5rem 0.65rem;border-radius:var(--radius-sm);background:var(--bg-subtle);text-decoration:none;color:var(--text-main);transition:all 0.15s;" onmouseover="this.style.background='var(--primary-light)'" onmouseout="this.style.background='var(--bg-subtle)'">
+              <a href="../../tools/${r.category}/${r.slug}" style="display:flex;align-items:center;justify-content:space-between;padding:0.5rem 0.65rem;border-radius:var(--radius-sm);background:var(--bg-subtle);text-decoration:none;color:var(--text-main);transition:all 0.15s;" onmouseover="this.style.background='var(--primary-light)'" onmouseout="this.style.background='var(--bg-subtle)'">
                 <span style="font-size:0.85rem;font-weight:600;color:var(--secondary);">${r.name}</span>
                 <span style="color:var(--primary);font-size:0.85rem;font-weight:700;">&rarr;</span>
               </a>
@@ -891,7 +891,7 @@ ${getHeaderHtml('../../', tool.category)}
         <h2>More Recommended Online Tools</h2>
         <div class="grid-tools" style="margin-top:1rem;margin-bottom:0;">
           ${relatedTools.map(r => `
-            <a href="../../tools/${r.category}/${r.slug}.html" class="tool-card" onclick="saveRecent('${r.id}')">
+            <a href="../../tools/${r.category}/${r.slug}" class="tool-card" onclick="saveRecent('${r.id}')">
               <div class="tool-card-header">
                 <span class="category-tag">${catMap[r.category] ? catMap[r.category].name : r.category}</span>
               </div>
@@ -930,7 +930,7 @@ function getStaticPageHtml(pageType, tools) {
     desc: t.shortDesc,
     cat: t.category,
     catName: catMap[t.category] ? catMap[t.category].name : t.category,
-    url: `tools/${t.category}/${t.slug}.html`,
+    url: `tools/${t.category}/${t.slug}`,
     keywords: t.keywords
   })));
 
@@ -1014,7 +1014,7 @@ function getStaticPageHtml(pageType, tools) {
 
       <h2>5. Contact Information</h2>
       <p>
-        If you have questions regarding this Privacy Policy, please reach out to us via our <a href="contact.html">Contact Us</a> page.
+        If you have questions regarding this Privacy Policy, please reach out to us via our <a href="contact">Contact Us</a> page.
       </p>
     `;
   } else if (pageType === 'terms') {
@@ -1115,7 +1115,7 @@ function getStaticPageHtml(pageType, tools) {
           The page or tool you are looking for may have been moved, renamed, or does not exist.
         </p>
         <div class="btn-group" style="justify-content:center;">
-          <a href="index.html" class="btn btn-primary">Return to Homepage</a>
+          <a href="./" class="btn btn-primary">Return to Homepage</a>
           <button class="btn btn-secondary" onclick="document.getElementById('openSearchBtn').click()">Search All Tools</button>
         </div>
       </div>
