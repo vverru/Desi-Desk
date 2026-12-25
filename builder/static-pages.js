@@ -36,21 +36,21 @@ function getIndexHtml(tools) {
   <title>DesiDesk - 109+ Free Online Tools For Your Daily Work</title>
   <meta name="description" content="109+ free online tools for PDF, image, text, calculations, converters, developer utilities, and generators. 100% private, browser-based, zero file uploads.">
   <meta name="keywords" content="online tools, pdf tools, compress pdf, merge pdf, image compressor, emi calculator, gst calculator, json formatter, qr code generator, free web tools">
-  <link rel="canonical" href="https://www.desidesk.in/">
+  <link rel="canonical" href="https://desidesk.in/">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#2563eb">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://www.desidesk.in/">
+  <meta property="og:url" content="https://desidesk.in/">
   <meta property="og:title" content="DesiDesk - 109+ Free Online Tools For Your Daily Work">
   <meta property="og:description" content="Fast, 100% private browser-based online tools. No file uploads, no registration required.">
-  <meta property="og:image" content="https://www.desidesk.in/favicon.svg">
+  <meta property="og:image" content="https://desidesk.in/favicon.svg">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://www.desidesk.in/">
+  <meta name="twitter:url" content="https://desidesk.in/">
   <meta name="twitter:title" content="DesiDesk - 109+ Free Online Tools">
   <meta name="twitter:description" content="All-in-one suite of 109+ fast, free and 100% private online tools.">
 
@@ -476,12 +476,12 @@ function getCategoryPageHtml(cat, allTools) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${cat.seoTitle}</title>
   <meta name="description" content="${cat.seoDesc}">
-  <link rel="canonical" href="https://www.desidesk.in/categories/${cat.slug}.html">
+  <link rel="canonical" href="https://desidesk.in/categories/${cat.slug}">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <meta name="theme-color" content="${cat.accentColor}">
 
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://www.desidesk.in/categories/${cat.slug}.html">
+  <meta property="og:url" content="https://desidesk.in/categories/${cat.slug}">
   <meta property="og:title" content="${cat.seoTitle}">
   <meta property="og:description" content="${cat.seoDesc}">
 
@@ -683,13 +683,13 @@ function getToolPageHtml(tool, allTools) {
   <title>${tool.seoTitle}</title>
   <meta name="description" content="${tool.seoDesc}">
   <meta name="keywords" content="${tool.keywords || ''}">
-  <link rel="canonical" href="https://www.desidesk.in/tools/${tool.category}/${tool.slug}.html">
+  <link rel="canonical" href="https://desidesk.in/tools/${tool.category}/${tool.slug}">
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
   <meta name="theme-color" content="${cat.accentColor}">
 
   <!-- Open Graph -->
   <meta property="og:type" content="article">
-  <meta property="og:url" content="https://www.desidesk.in/tools/${tool.category}/${tool.slug}.html">
+  <meta property="og:url" content="https://desidesk.in/tools/${tool.category}/${tool.slug}">
   <meta property="og:title" content="${tool.seoTitle}">
   <meta property="og:description" content="${tool.seoDesc}">
 
@@ -1081,7 +1081,7 @@ function getStaticPageHtml(pageType, tools) {
           </p>
           <div style="margin-top:1.5rem;display:flex;flex-direction:column;gap:0.75rem;">
             <div><strong>Email:</strong> <a href="mailto:support@desidesk.in">support@desidesk.in</a></div>
-            <div><strong>Website:</strong> <a href="https://www.desidesk.in/">https://www.desidesk.in/</a></div>
+            <div><strong>Website:</strong> <a href="https://desidesk.in/">https://desidesk.in/</a></div>
             <div><strong>Response Time:</strong> Typically within 24 to 48 hours.</div>
           </div>
         </div>
@@ -1122,7 +1122,7 @@ function getStaticPageHtml(pageType, tools) {
     `;
   }
 
-  const canonicalPath = pageType === 'about' ? 'about.html' : (pageType === 'privacy' ? 'privacy-policy.html' : (pageType === 'terms' ? 'terms.html' : (pageType === 'disclaimer' ? 'disclaimer.html' : (pageType === 'contact' ? 'contact.html' : '404.html'))));
+  const canonicalPath = pageType === 'about' ? 'about' : (pageType === 'privacy' ? 'privacy-policy' : (pageType === 'terms' ? 'terms' : (pageType === 'disclaimer' ? 'disclaimer' : (pageType === 'contact' ? 'contact' : '404'))));
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -1131,7 +1131,7 @@ function getStaticPageHtml(pageType, tools) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${title}</title>
   <meta name="description" content="${desc}">
-  <link rel="canonical" href="https://www.desidesk.in/${canonicalPath}">
+  <link rel="canonical" href="https://desidesk.in/${canonicalPath}">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <meta name="theme-color" content="#2563eb">
 
