@@ -6,9 +6,9 @@ module.exports = [
   slug: 'compress-pdf',
   category: 'pdf',
   name: 'Compress PDF Online',
-  shortDesc: 'Reduce PDF file size online while maintaining quality. Batch compress multiple PDFs with ZIP download.',
+  shortDesc: 'Reduce PDF file size online for email and form uploads. Batch compress multiple PDFs with ZIP download.',
   seoTitle: 'Compress PDF Online - Reduce PDF File Size Free & Fast | DesiDesk',
-  seoDesc: 'Compress PDF files online directly in your browser. Batch reduce PDF size by 50-80% without quality loss. 100% private and free on DesiDesk.',
+  seoDesc: 'Compress PDF online free in your browser — shrink PDF for email and form upload limits, no sign-up, files never leave your device.',
   keywords: 'compress pdf, reduce pdf size, shrink pdf online, batch compress pdf, pdf compressor free, compress multiple pdfs',
   libs: [
     'https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js',

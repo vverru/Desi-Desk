@@ -676,7 +676,7 @@ module.exports = [
     name: 'Discount & Sale Calculator',
     shortDesc: 'Final price after % off on MRP, with double discount support — see total savings in ₹ instantly.',
     seoTitle: 'Discount Calculator – % Off, Sale Price & Double Discount | DesiDesk',
-    seoDesc: 'Find the final price after % off on MRP. Add an extra promo discount too — 50% + 20% means 68% off, not 70%. See your savings in ₹ instantly. Free, no sign-up.',
+    seoDesc: 'Find the final price after % off on MRP. Add an extra promo discount too — 50% + 20% means 60% off, not 70%. See your savings in ₹ instantly. Free, no sign-up.',
     keywords: 'discount calculator, percent off calculator, sale price calculator, double discount calculator, mrp discount',
     howToSteps: [
       'Enter the original retail price.',
