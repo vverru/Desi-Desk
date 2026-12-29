@@ -2329,6 +2329,18 @@ details[open] .faq-question::after {
   .tool-card-footer{font-size:.72rem}
 }
 </style>
+
+<style id="top-page-content-2026">
+.guide-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0}
+.guide-table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:320px}
+.guide-table th,.guide-table td{border:1px solid var(--border-light);padding:.6rem .75rem;text-align:left;color:var(--text-muted)}
+.guide-table th{background:var(--bg-subtle);color:var(--secondary);font-weight:700}
+.content-block .formula{background:var(--bg-subtle);border:1px solid var(--border-light);border-radius:var(--radius-md);padding:1rem;font-weight:700;color:var(--secondary);margin:1rem 0;overflow-x:auto}
+</style>
+
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do stacked discounts work?", "acceptedAnswer": {"@type": "Answer", "text": "An additional discount is applied to the already-discounted price, not added directly to the first percentage."}}, {"@type": "Question", "name": "Is 50% + extra 20% equal to 70% off?", "acceptedAnswer": {"@type": "Answer", "text": "No. The extra 20% comes off the reduced price, so 50% + extra 20% is 60% off in total. On ₹1,000 you pay ₹400."}}, {"@type": "Question", "name": "How much is 40% off on ₹999?", "acceptedAnswer": {"@type": "Answer", "text": "40% of ₹999 is ₹399.60, so the sale price is ₹599.40."}}, {"@type": "Question", "name": "How do I calculate the sale price myself?", "acceptedAnswer": {"@type": "Answer", "text": "Sale price = MRP × (1 − discount% ÷ 100). With an extra discount, apply the same formula again on the reduced price."}}]}
+  </script>
 </head>
 <body>
 
@@ -2690,13 +2702,23 @@ details[open] .faq-question::after {
           <div class="section-badge">FAQs</div>
           <h2>Frequently Asked Questions</h2>
           <div class="faq-list" style="margin-top:1.25rem;">
-            
               <details class="faq-item" open>
                 <summary class="faq-question">How do stacked discounts work?</summary>
                 <div class="faq-answer">An additional discount is applied to the already-discounted price, not added directly to the first percentage.</div>
               </details>
-            
-          </div>
+              <details class="faq-item">
+                <summary class="faq-question">Is 50% + extra 20% equal to 70% off?</summary>
+                <div class="faq-answer">No. The extra 20% comes off the reduced price, so 50% + extra 20% is 60% off in total. On ₹1,000 you pay ₹400.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">How much is 40% off on ₹999?</summary>
+                <div class="faq-answer">40% of ₹999 is ₹399.60, so the sale price is ₹599.40.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">How do I calculate the sale price myself?</summary>
+                <div class="faq-answer">Sale price = MRP × (1 − discount% ÷ 100). With an extra discount, apply the same formula again on the reduced price.</div>
+              </details>
+            </div>
         </div>
         
       </div>
@@ -2741,7 +2763,7 @@ details[open] .faq-question::after {
             <h4>Key Features</h4>
           </div>
           <ul class="features-list">
-            <li>Primary discount percentage or flat amount.</li><li>Stacked discount support (e.g. 50% + extra 20% off).</li><li>Detailed savings summary.</li><li>Instant calculation.</li>
+            <li>Primary discount percentage.</li><li>Stacked discount support (e.g. 50% + extra 20% off).</li><li>Detailed savings summary.</li><li>Instant calculation.</li>
           </ul>
         </div>
 
@@ -2789,9 +2811,22 @@ details[open] .faq-question::after {
     <!-- Below the Main Tool: Features & Benefits & More Recommended Tools -->
     <section class="seo-section">
       <div class="content-block">
+        <h2>Double Discount Explained — 50% + 20% Is 60% Off, Not 70%</h2>
+
+        <p>A discount is always taken off the price in front of you. When a shop says "50% off + extra 20% off", the extra 20% comes off the already reduced price, not the original. So 50% + 20% is <strong>60% off in total, not 70%</strong>: on ₹1,000, the first discount brings it to ₹500, and the extra 20% brings it to ₹400.</p>
+        <div class="formula">Sale price = MRP × (1 − discount% ÷ 100)<br>With extra discount: Sale price = MRP × (1 − first% ÷ 100) × (1 − extra% ÷ 100)</div>
+        <h3>Double discount table</h3>
+<div class="guide-table-wrap"><table class="guide-table"><thead><tr><th>Offer</th><th>Total discount</th><th>You pay</th></tr></thead><tbody><tr><td>50% + extra 20%</td><td>60%</td><td>40% of MRP</td></tr><tr><td>40% + extra 10%</td><td>46%</td><td>54% of MRP</td></tr><tr><td>30% + extra 20%</td><td>44%</td><td>56% of MRP</td></tr><tr><td>25% + extra 10%</td><td>32.5%</td><td>67.5% of MRP</td></tr><tr><td>20% + extra 20%</td><td>36%</td><td>64% of MRP</td></tr><tr><td>10% + extra 10%</td><td>19%</td><td>81% of MRP</td></tr></tbody></table></div>
+        <h3>Sale price examples</h3>
+<div class="guide-table-wrap"><table class="guide-table"><thead><tr><th>MRP</th><th>Discount</th><th>Sale price</th><th>You save</th></tr></thead><tbody><tr><td>₹999</td><td>40% off</td><td>₹599.40</td><td>₹399.60</td></tr><tr><td>₹1,499</td><td>30% off</td><td>₹1,049.30</td><td>₹449.70</td></tr><tr><td>₹499</td><td>20% off</td><td>₹399.20</td><td>₹99.80</td></tr><tr><td>₹10,000</td><td>15% off</td><td>₹8,500</td><td>₹1,500</td></tr><tr><td>₹2,000</td><td>25% + extra 10%</td><td>₹1,350</td><td>₹650</td></tr></tbody></table></div>
+        <p>The calculator above rounds the final price to the nearest rupee. Before paying, also check whether delivery charges or GST are added after the discount, because those are not part of the discount.</p>
+
+      </div>
+
+      <div class="content-block">
         <h2>Features &amp; Benefits of Discount & Sale Calculator</h2>
         <ul>
-          <li>Primary discount percentage or flat amount.</li><li>Stacked discount support (e.g. 50% + extra 20% off).</li><li>Detailed savings summary.</li><li>Instant calculation.</li>
+          <li>Primary discount percentage.</li><li>Stacked discount support (e.g. 50% + extra 20% off).</li><li>Detailed savings summary.</li><li>Instant calculation.</li>
         </ul>
       </div>
 

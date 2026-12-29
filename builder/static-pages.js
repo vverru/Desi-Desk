@@ -676,6 +676,19 @@ function getToolPageHtml(tool, allTools) {
 
   const externalLibsHtml = buildLibraryTags(tool);
 
+  // FAQPage schema from the same faqs shown on the page (exact match)
+  const faqSchemaHtml = (tool.faqs && tool.faqs.length > 0)
+    ? '  <script type="application/ld+json">\n  ' + JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: tool.faqs.map(faq => ({
+          '@type': 'Question',
+          name: String(faq.q).replace(/<[^>]*>/g, ''),
+          acceptedAnswer: { '@type': 'Answer', text: String(faq.a).replace(/<[^>]*>/g, '') }
+        }))
+      }) + '\n  </' + 'script>\n'
+    : '';
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -706,7 +719,7 @@ ${css}
     (function(){try{var t=localStorage.getItem('desidesk_theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
   ${externalLibsHtml}
-</head>
+${faqSchemaHtml}</head>
 <body>
 ${getHeaderHtml('../../', tool.category)}
 
@@ -875,6 +888,7 @@ ${getHeaderHtml('../../', tool.category)}
 
     <!-- Below the Main Tool: Features & Benefits & More Recommended Tools -->
     <section class="seo-section">
+      ${tool.extraHtml || ''}
       <div class="content-block">
         <h2>Features &amp; Benefits of ${tool.name}</h2>
         <ul>

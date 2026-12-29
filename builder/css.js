@@ -2301,5 +2301,12 @@ details[open] .faq-question::after {
   .tool-card-footer{font-size:.72rem}
 }
 
+
+/* Guide tables (top-page content, 2026-12-29) */
+.guide-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0}
+.guide-table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:320px}
+.guide-table th,.guide-table td{border:1px solid var(--border-light);padding:.6rem .75rem;text-align:left;color:var(--text-muted)}
+.guide-table th{background:var(--bg-subtle);color:var(--secondary);font-weight:700}
+.content-block .formula{background:var(--bg-subtle);border:1px solid var(--border-light);border-radius:var(--radius-md);padding:1rem;font-weight:700;color:var(--secondary);margin:1rem 0;overflow-x:auto}
 `;
 };

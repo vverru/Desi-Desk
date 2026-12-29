@@ -2357,6 +2357,18 @@ details[open] .faq-question::after {
   .tool-card-footer{font-size:.72rem}
 }
 </style>
+
+<style id="top-page-content-2026">
+.guide-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0}
+.guide-table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:320px}
+.guide-table th,.guide-table td{border:1px solid var(--border-light);padding:.6rem .75rem;text-align:left;color:var(--text-muted)}
+.guide-table th{background:var(--bg-subtle);color:var(--secondary);font-weight:700}
+.content-block .formula{background:var(--bg-subtle);border:1px solid var(--border-light);border-radius:var(--radius-md);padding:1rem;font-weight:700;color:var(--secondary);margin:1rem 0;overflow-x:auto}
+</style>
+
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does client-side PDF compression work?", "acceptedAnswer": {"@type": "Answer", "text": "DesiDesk rebuilds each page as an optimized image inside your browser and saves it as a smaller PDF. Your files are never uploaded to any external server."}}, {"@type": "Question", "name": "Can I compress multiple PDF documents together?", "acceptedAnswer": {"@type": "Answer", "text": "Yes! You can add multiple PDF files at once. Each file will show its original size, new compressed size, and individual download button, plus a \"Download ZIP\" option to get all files at once."}}, {"@type": "Question", "name": "What compression level should I choose?", "acceptedAnswer": {"@type": "Answer", "text": "60% is the default and suits email and everyday documents. For a form or portal size limit, try 80% or 90%, then open the file and check that small text is still readable."}}, {"@type": "Question", "name": "Will text stay selectable in the compressed PDF?", "acceptedAnswer": {"@type": "Answer", "text": "No. Pages are rebuilt as images to shrink the file, so text is not selectable or searchable in the compressed copy. Keep your original file if you need to copy text later."}}, {"@type": "Question", "name": "Can I compress a PDF to exactly 200 KB?", "acceptedAnswer": {"@type": "Answer", "text": "There is no exact-size setting. Try a higher slider level, check the new size shown, and repeat until the file is below your limit."}}, {"@type": "Question", "name": "Is it safe to compress Aadhaar or marksheet PDFs here?", "acceptedAnswer": {"@type": "Answer", "text": "Compression runs entirely in your browser and files are never uploaded, so your documents stay on your own device."}}]}
+  </script>
 </head>
 <body>
 
@@ -2738,23 +2750,31 @@ details[open] .faq-question::after {
           <div class="section-badge">FAQs</div>
           <h2>Frequently Asked Questions</h2>
           <div class="faq-list" style="margin-top:1.25rem;">
-            
               <details class="faq-item" open>
                 <summary class="faq-question">How does client-side PDF compression work?</summary>
-                <div class="faq-answer">DesiDesk renders PDF page streams and re-encodes high-resolution embedded images and objects using optimized compression algorithms inside your browser. Your sensitive files are never uploaded to any external server.</div>
+                <div class="faq-answer">DesiDesk rebuilds each page as an optimized image inside your browser and saves it as a smaller PDF. Your files are never uploaded to any external server.</div>
               </details>
-            
-              <details class="faq-item" >
+              <details class="faq-item">
                 <summary class="faq-question">Can I compress multiple PDF documents together?</summary>
-                <div class="faq-answer">Yes! You can add multiple PDF files at once. Each file will show its original size, new compressed size, and individual download button, plus a "Download ZIP" option to get all files at once.</div>
+                <div class="faq-answer">Yes! You can add multiple PDF files at once. Each file will show its original size, new compressed size, and individual download button, plus a &quot;Download ZIP&quot; option to get all files at once.</div>
               </details>
-            
-              <details class="faq-item" >
+              <details class="faq-item">
                 <summary class="faq-question">What compression level should I choose?</summary>
-                <div class="faq-answer">60% is recommended for everyday documents and email attachments, providing a 40-70% size reduction with crisp text and clear images.</div>
+                <div class="faq-answer">60% is the default and suits email and everyday documents. For a form or portal size limit, try 80% or 90%, then open the file and check that small text is still readable.</div>
               </details>
-            
-          </div>
+              <details class="faq-item">
+                <summary class="faq-question">Will text stay selectable in the compressed PDF?</summary>
+                <div class="faq-answer">No. Pages are rebuilt as images to shrink the file, so text is not selectable or searchable in the compressed copy. Keep your original file if you need to copy text later.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Can I compress a PDF to exactly 200 KB?</summary>
+                <div class="faq-answer">There is no exact-size setting. Try a higher slider level, check the new size shown, and repeat until the file is below your limit.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Is it safe to compress Aadhaar or marksheet PDFs here?</summary>
+                <div class="faq-answer">Compression runs entirely in your browser and files are never uploaded, so your documents stay on your own device.</div>
+              </details>
+            </div>
         </div>
         
       </div>
@@ -2856,6 +2876,26 @@ details[open] .faq-question::after {
 
     <!-- Below the Main Tool: Features & Benefits & More Recommended Tools -->
     <section class="seo-section">
+      <div class="content-block">
+        <h2>Reduce PDF Size for Forms — Below 200 KB or 1 MB</h2>
+
+        <p>Many government forms, job portals and college admission sites accept a PDF only below a size limit, often 1 MB or 2 MB. This tool makes your PDF smaller right in your browser — the file is never uploaded to any server, so documents like Aadhaar card, marksheet or resume stay on your own phone or computer.</p>
+        <h3>Which compression level should I choose?</h3>
+        <p>The slider goes from 10% to 90%. Higher means a smaller file, but pages can look softer.</p>
+<div class="guide-table-wrap"><table class="guide-table"><thead><tr><th>Slider level</th><th>Best for</th><th>What to expect</th></tr></thead><tbody><tr><td>10–30%</td><td>Keeping quality high</td><td>Small size reduction, pages stay sharp</td></tr><tr><td>40–60%</td><td>Email, WhatsApp, everyday documents</td><td>Good balance of size and clarity (60% is the default)</td></tr><tr><td>70–90%</td><td>Form and portal upload limits</td><td>Smallest file; small text may look soft, so zoom and check</td></tr></tbody></table></div>
+        <h3>How to bring a PDF below 200 KB or 1 MB</h3>
+        <ol>
+          <li>Add your PDF and try 60% first. The result shows the new size before you download.</li>
+          <li>If it is still above the limit, move the slider higher, for example 80% or 90%, and compress again.</li>
+          <li>Open the downloaded file and zoom in. Check that names, roll numbers, stamps and signatures are clearly readable.</li>
+          <li>Keep your original file safe and upload only the compressed copy.</li>
+        </ol>
+        <p>There is no exact-size setting: the tool cannot be told "make it exactly 200 KB". How small a PDF can go depends on the file itself. A scanned photo-heavy PDF shrinks a lot; a PDF that is already small may hardly change, and if the compressed copy would be bigger than the original, the tool gives you a lightly re-saved copy instead.</p>
+        <h3>One thing to know before you compress</h3>
+        <p>To shrink the file, each page is rebuilt as an image. That means text in the compressed copy is <strong>not selectable or searchable</strong>, and links or form fields do not carry over. For uploading to a form or sending on WhatsApp this is fine, but keep the original if you need to copy text from it later.</p>
+
+      </div>
+
       <div class="content-block">
         <h2>Features &amp; Benefits of Compress PDF Online</h2>
         <ul>
