@@ -983,16 +983,16 @@ function getStaticPageHtml(pageType, tools) {
         <p>Explore helpful tips for maximizing your productivity with DesiDesk browser tools:</p>
         <div class="steps-grid" style="margin-top:1.25rem;">
           <div class="step-card">
-            <div class="step-title">How to Compress PDFs Safely</div>
-            <div class="step-desc">Learn how client-side PDF raster recompression reduces file size by 50-80% without exposing private contracts to external servers.</div>
+            <div class="step-title"><a href="tools/pdf/compress-pdf">How to Compress PDFs Safely</a></div>
+            <div class="step-desc">Shrink a PDF in your browser for email and form upload limits. Your file never leaves your device; note that text in the compressed copy is no longer selectable, so keep your original file.</div>
           </div>
           <div class="step-card">
-            <div class="step-title">Optimizing Web Images with WebP</div>
-            <div class="step-desc">Why converting JPG and PNG to modern WebP format speeds up your website load times by up to 35%.</div>
+            <div class="step-title"><a href="tools/image/image-to-webp">Optimizing Web Images with WebP</a></div>
+            <div class="step-desc">Convert JPG and PNG images to WebP, a modern format that usually makes image files smaller for websites.</div>
           </div>
           <div class="step-card">
-            <div class="step-title">Mastering GST &amp; Loan EMI Calculations</div>
-            <div class="step-desc">Understand compound interest schedules and Indian GST tax brackets for smarter budgeting.</div>
+            <div class="step-title"><a href="tools/calculator/gst-calculator">Mastering GST &amp; Loan EMI Calculations</a></div>
+            <div class="step-desc">Work out GST amounts with the <a href="tools/calculator/gst-calculator">GST Calculator</a> and monthly loan payments with the <a href="tools/calculator/emi-calculator">EMI Calculator</a>, with examples.</div>
           </div>
         </div>
       </div>
@@ -1002,7 +1002,7 @@ function getStaticPageHtml(pageType, tools) {
     desc = 'DesiDesk privacy policy: We do not upload, store, or process your files on remote servers. All operations run locally in your browser.';
     contentHtml = `
       <h1>Privacy Policy</h1>
-      <p class="tool-page-lead">Last Updated: October 2026</p>
+      <p class="tool-page-lead">Last Updated: December 2026</p>
 
       <h2>1. Client-Side Processing Guarantee</h2>
       <p>
@@ -1014,20 +1014,31 @@ function getStaticPageHtml(pageType, tools) {
 
       <h2>2. Data Collection and Tracking</h2>
       <p>
-        We do not require user accounts, email addresses, phone numbers, or passwords to use our tools. We do not track your personal identity or sell your data to any third party.
+        We do not require user accounts, email addresses, phone numbers, or passwords to use our tools, and we do not sell your personal data to any third party. Apart from the advertising cookies described below, we do not track your personal identity.
       </p>
 
-      <h2>3. Local Storage</h2>
+      <h2>3. Advertising and Cookies</h2>
+      <p>
+        DesiDesk may show advertisements served by Google AdSense and its advertising partners. Google and third-party vendors use cookies to serve ads based on your prior visits to this and other websites. These cookies help show ads that are more relevant to you and measure how ads perform.
+      </p>
+      <p>
+        You can turn off personalised advertising at any time in <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google Ads Settings</a>. You can also block or delete cookies in your browser settings; the tools on this site will keep working either way.
+      </p>
+      <p>
+        Advertising cookies never receive the files or inputs you use in our tools. As stated above, your files and tool data stay on your device and are not uploaded to DesiDesk or shared with advertisers.
+      </p>
+
+      <h2>4. Local Storage</h2>
       <p>
         Certain non-sensitive preferences, such as your theme choice or list of recently used tools, may be stored in your browser's <code>localStorage</code>. This data never leaves your device and can be cleared at any time via your browser settings.
       </p>
 
-      <h2>4. External Libraries</h2>
+      <h2>5. External Libraries</h2>
       <p>
         Certain tools load browser-compatible libraries (such as pdf-lib or JSZip) from public Content Delivery Networks (CDNs) or local bundled assets. These CDNs only serve static script assets and do not receive or process your uploaded files.
       </p>
 
-      <h2>5. Contact Information</h2>
+      <h2>6. Contact Information</h2>
       <p>
         If you have questions regarding this Privacy Policy, please reach out to us via our <a href="contact">Contact Us</a> page.
       </p>
