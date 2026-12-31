@@ -144,18 +144,18 @@ module.exports = [
     slug: 'gst-calculator',
     category: 'calculator',
     name: 'GST Calculator',
-    shortDesc: 'Calculate GST amounts (CGST, SGST, IGST) at 5%, 12%, 18%, 28% for inclusive or exclusive prices.',
+    shortDesc: 'Calculate GST amounts (CGST, SGST, IGST) at 5%, 18%, 40% or a custom rate, for inclusive or exclusive prices.',
     seoTitle: 'GST Calculator Online - Indian GST Exclusive & Inclusive | DesiDesk',
-    seoDesc: 'Calculate GST amounts in India with CGST, SGST, IGST breakdown. Supports standard rates (5%, 12%, 18%, 28%) for GST inclusive and exclusive prices.',
+    seoDesc: 'Calculate GST amounts in India with CGST, SGST, IGST breakdown. Supports current GST rates (5%, 18%, 40%) plus old and custom rates, for GST inclusive and exclusive prices.',
     keywords: 'gst calculator, calculate gst online, gst inclusive calculator, gst exclusive, cgst sgst calculator, indian gst',
     howToSteps: [
       'Enter the initial amount in Rupees (₹).',
-      'Select the applicable GST slab (5%, 12%, 18%, 28%, or custom).',
+      'Select the applicable GST rate (5%, 18%, 40%, or custom).',
       'Choose whether GST is "Exclusive" (add to price) or "Inclusive" (extract from price).',
       'View instant breakdown of CGST, SGST, total GST, and final price.'
     ],
     features: [
-      'Supports all standard Indian GST tax slabs (5%, 12%, 18%, 28%).',
+      'Supports current Indian GST rates (5%, 18%, 40%), old rates, and custom rates.',
       'CGST and SGST 50/50 division or full IGST.',
       'GST Inclusive and GST Exclusive calculation modes.',
       'Formula explanation and detailed currency breakdown.'

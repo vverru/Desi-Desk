@@ -2329,6 +2329,16 @@ details[open] .faq-question::after {
   .tool-card-footer{font-size:.72rem}
 }
 </style>
+<style id="top-page-content-2026">
+.guide-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0}
+.guide-table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:320px}
+.guide-table th,.guide-table td{border:1px solid var(--border-light);padding:.6rem .75rem;text-align:left;color:var(--text-muted)}
+.guide-table th{background:var(--bg-subtle);color:var(--secondary);font-weight:700}
+.content-block .formula{background:var(--bg-subtle);border:1px solid var(--border-light);border-radius:var(--radius-md);padding:1rem;font-weight:700;color:var(--secondary);margin:1rem 0;overflow-x:auto}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the compounding frequency for SIP?", "acceptedAnswer": {"@type": "Answer", "text": "SIP calculations assume monthly compounding as investments are deposited each month."}}, {"@type": "Question", "name": "How much will ₹5,000 a month become in 10 years at 12%?", "acceptedAnswer": {"@type": "Answer", "text": "At an assumed 12% yearly return, ₹5,000 a month for 10 years (₹6,00,000 invested) grows to about ₹11,61,695. This is an example calculation, not a guaranteed return."}}, {"@type": "Question", "name": "Is SIP return guaranteed?", "acceptedAnswer": {"@type": "Answer", "text": "No. Mutual fund returns move with the market and are not guaranteed. The rate you enter here is only an assumption to show how compounding works."}}, {"@type": "Question", "name": "Why does starting early matter in SIP?", "acceptedAnswer": {"@type": "Answer", "text": "Compounding needs time. At an assumed 12%, ₹5,000 a month becomes about ₹4,12,432 in 5 years but about ₹49,95,740 in 20 years, even though you invest only four times as much."}}, {"@type": "Question", "name": "SIP me kitna paisa banega?", "acceptedAnswer": {"@type": "Answer", "text": "Har mahine ki rakam, ummeed wala return aur saal dalo. Calculator kul jama rakam aur andaaz se banti rakam dikhayega — par asal return bazaar par nirbhar hai, pakka nahi hota."}}]}
+</script>
 </head>
 <body>
 
@@ -2691,10 +2701,25 @@ details[open] .faq-question::after {
           <div class="section-badge">FAQs</div>
           <h2>Frequently Asked Questions</h2>
           <div class="faq-list" style="margin-top:1.25rem;">
-            
               <details class="faq-item" open>
                 <summary class="faq-question">What is the compounding frequency for SIP?</summary>
                 <div class="faq-answer">SIP calculations assume monthly compounding as investments are deposited each month.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">How much will ₹5,000 a month become in 10 years at 12%?</summary>
+                <div class="faq-answer">At an assumed 12% yearly return, ₹5,000 a month for 10 years (₹6,00,000 invested) grows to about ₹11,61,695. This is an example calculation, not a guaranteed return.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Is SIP return guaranteed?</summary>
+                <div class="faq-answer">No. Mutual fund returns move with the market and are not guaranteed. The rate you enter here is only an assumption to show how compounding works.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Why does starting early matter in SIP?</summary>
+                <div class="faq-answer">Compounding needs time. At an assumed 12%, ₹5,000 a month becomes about ₹4,12,432 in 5 years but about ₹49,95,740 in 20 years, even though you invest only four times as much.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">SIP me kitna paisa banega?</summary>
+                <div class="faq-answer">Har mahine ki rakam, ummeed wala return aur saal dalo. Calculator kul jama rakam aur andaaz se banti rakam dikhayega — par asal return bazaar par nirbhar hai, pakka nahi hota.</div>
               </details>
             
           </div>
@@ -2794,6 +2819,17 @@ details[open] .faq-question::after {
 
     <!-- Below the Main Tool: Features & Benefits & More Recommended Tools -->
     <section class="seo-section">
+      <div class="content-block">
+        <h2>SIP Explained — ₹5,000 a Month for 10 Years</h2>
+        <p>A SIP (Systematic Investment Plan) invests a fixed amount every month in a mutual fund. Each instalment buys units at that month's price, and the returns themselves start earning returns — this is compounding. The longer the money stays invested, the stronger this effect becomes.</p>
+        <div class="formula">Maturity = P × [((1+i)^N − 1) ÷ i] × (1+i)<br>P = monthly SIP, i = monthly return (yearly ÷ 12), N = months</div>
+        <p><strong>Example:</strong> ₹5,000 a month at an assumed 12% yearly return for 10 years. You invest ₹6,00,000 in total, and the calculation gives about <strong>₹11,61,695</strong> — roughly ₹5,61,695 of growth on top of your money.</p>
+        <h3>Same SIP, more time (₹5,000/month, assumed 12%)</h3>
+        <div class="guide-table-wrap"><table class="guide-table"><thead><tr><th>Time</th><th>You invest</th><th>Example value</th><th>Growth</th></tr></thead><tbody><tr><td>5 years</td><td>₹3,00,000</td><td>₹4,12,432</td><td>₹1,12,432</td></tr><tr><td>10 years</td><td>₹6,00,000</td><td>₹11,61,695</td><td>₹5,61,695</td></tr><tr><td>15 years</td><td>₹9,00,000</td><td>₹25,22,880</td><td>₹16,22,880</td></tr><tr><td>20 years</td><td>₹12,00,000</td><td>₹49,95,740</td><td>₹37,95,740</td></tr><tr><td>25 years</td><td>₹15,00,000</td><td>₹94,88,175</td><td>₹79,88,175</td></tr></tbody></table></div>
+        <p>Notice the jump between 15 and 25 years: you invest ₹6,00,000 more, but the example value grows by about ₹69,65,295. That is compounding doing the heavy work in the later years, which is why starting early matters more than starting big.</p>
+        <p><strong>Important:</strong> mutual fund returns are not guaranteed and can be lower, or even negative for a period. The 12% used above is only an assumption for the example. Check the fund's own documents and your risk comfort before investing, and do not treat this calculator as financial advice.</p>
+      </div>
+
       <div class="content-block">
         <h2>Features &amp; Benefits of SIP Return Calculator</h2>
         <ul>

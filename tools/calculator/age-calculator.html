@@ -2329,6 +2329,16 @@ details[open] .faq-question::after {
   .tool-card-footer{font-size:.72rem}
 }
 </style>
+<style id="top-page-content-2026">
+.guide-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0}
+.guide-table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:320px}
+.guide-table th,.guide-table td{border:1px solid var(--border-light);padding:.6rem .75rem;text-align:left;color:var(--text-muted)}
+.guide-table th{background:var(--bg-subtle);color:var(--secondary);font-weight:700}
+.content-block .formula{background:var(--bg-subtle);border:1px solid var(--border-light);border-radius:var(--radius-md);padding:1rem;font-weight:700;color:var(--secondary);margin:1rem 0;overflow-x:auto}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does this calculator account for leap years?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the calculation uses native calendar date mathematics and accounts for leap days in February."}}, {"@type": "Question", "name": "How do I calculate age for a government form?", "acceptedAnswer": {"@type": "Answer", "text": "Government forms usually ask for age as on a fixed cutoff date given in the notification, not today's date. Enter your date of birth and set the second date to that cutoff date to get the exact age the form will count."}}, {"@type": "Question", "name": "I was born on 2 January 2000. Am I 26 on 1 January 2026?", "acceptedAnswer": {"@type": "Answer", "text": "No. You complete 26 years on 2 January 2026, so on 1 January 2026 your age is 25 years. One day can decide eligibility, which is why the cutoff date matters."}}, {"@type": "Question", "name": "What is the difference between age in years and exact age?", "acceptedAnswer": {"@type": "Answer", "text": "Age in years counts only completed years. Exact age also shows the months and days after your last birthday, which some forms and records ask for."}}, {"@type": "Question", "name": "Umar kaise nikalein?", "acceptedAnswer": {"@type": "Answer", "text": "Janm tareekh dalo, calculator aaj ki umar saal, mahine aur din me dikha dega. Sarkari form ke liye dusri tareekh me form ki cutoff date dalo."}}]}
+</script>
 </head>
 <body>
 
@@ -2694,10 +2704,25 @@ details[open] .faq-question::after {
           <div class="section-badge">FAQs</div>
           <h2>Frequently Asked Questions</h2>
           <div class="faq-list" style="margin-top:1.25rem;">
-            
               <details class="faq-item" open>
                 <summary class="faq-question">Does this calculator account for leap years?</summary>
                 <div class="faq-answer">Yes, the calculation uses native calendar date mathematics and accounts for leap days in February.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">How do I calculate age for a government form?</summary>
+                <div class="faq-answer">Government forms usually ask for age as on a fixed cutoff date given in the notification, not today's date. Enter your date of birth and set the second date to that cutoff date to get the exact age the form will count.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">I was born on 2 January 2000. Am I 26 on 1 January 2026?</summary>
+                <div class="faq-answer">No. You complete 26 years on 2 January 2026, so on 1 January 2026 your age is 25 years. One day can decide eligibility, which is why the cutoff date matters.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">What is the difference between age in years and exact age?</summary>
+                <div class="faq-answer">Age in years counts only completed years. Exact age also shows the months and days after your last birthday, which some forms and records ask for.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Umar kaise nikalein?</summary>
+                <div class="faq-answer">Janm tareekh dalo, calculator aaj ki umar saal, mahine aur din me dikha dega. Sarkari form ke liye dusri tareekh me form ki cutoff date dalo.</div>
               </details>
             
           </div>
@@ -2797,6 +2822,17 @@ details[open] .faq-question::after {
 
     <!-- Below the Main Tool: Features & Benefits & More Recommended Tools -->
     <section class="seo-section">
+      <div class="content-block">
+        <h2>Age Calculation — Exact Age and the Cutoff Date</h2>
+        <p>Your age in years increases only on your birthday. Someone born on 15 June 2000 is 25 until 14 June 2026, and turns 26 on 15 June 2026. Exact age counts the completed years, then the months and days since the last birthday.</p>
+        <div class="formula">Exact age = years completed + months since last birthday + days since last month completed</div>
+        <p><strong>Example:</strong> born 15 June 2000, checked on 31 December 2026 — exact age is <strong>26 years, 6 months and 16 days</strong>. The same person is simply "26" when a form asks for age in years.</p>
+        <h3>Age for government job and exam forms</h3>
+        <p>Most sarkari bharti notifications do not count age from today. They fix a <strong>cutoff date</strong> — for example, "age as on 1 January 2026" — and your age on that date decides whether you are inside the limit. Set the second date in this calculator to the cutoff date from the notification.</p>
+        <div class="guide-table-wrap"><table class="guide-table"><thead><tr><th>Date of birth</th><th>Cutoff date</th><th>Age counted</th><th>Why</th></tr></thead><tbody><tr><td>2 January 2000</td><td>1 January 2026</td><td>25 years</td><td>26th birthday is one day after cutoff</td></tr><tr><td>1 January 2000</td><td>1 January 2026</td><td>26 years</td><td>Birthday falls on the cutoff date</td></tr><tr><td>15 June 2000</td><td>1 January 2026</td><td>25 years</td><td>26th birthday comes in June 2026</td></tr><tr><td>31 December 1999</td><td>1 January 2026</td><td>26 years</td><td>26th birthday was a day before cutoff</td></tr></tbody></table></div>
+        <p>Age limits and relaxation for categories differ in every notification, so always read the official notice for your exam. If your date of birth on documents differs from your real one, forms go by the document — get it corrected through the issuing authority instead of guessing.</p>
+      </div>
+
       <div class="content-block">
         <h2>Features &amp; Benefits of Age Calculator</h2>
         <ul>
